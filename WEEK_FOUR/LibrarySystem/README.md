@@ -151,4 +151,4 @@ Completed tasks are ticked:
 
 ## Developer
 
-Peter Simpanye (Myself), learning C# as part of a 12-week roadmap toward building a Web API.
+Peter Simpanzye (Myself), learning C# as part of a 12-week roadmap toward building a Web API.
