@@ -127,7 +127,7 @@ Completed tasks are ticked:
 - [x] `ItemStatus` enum and `LibraryItem` base class
 - [x] `Book` and `DVD`
 - [x] `IFineable` implemented by both
-- [ ] `Member` and `Loan`
+- [x] `Member` and `Loan`
 - [ ] `Library` service class
 - [ ] Menu in `Program.cs`
 - [ ] Testing checklist completed
