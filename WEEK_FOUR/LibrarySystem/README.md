@@ -129,9 +129,9 @@ Completed tasks are ticked:
 - [x] `IFineable` implemented by both
 - [x] `Member` and `Loan`
 - [x] `Library` service class
-- [ ] Menu in `Program.cs`
-- [ ] Testing checklist completed
-- [ ] README design section reviewed
+- [x] Menu in `Program.cs`
+- [x] Testing checklist completed
+- [x] README design section reviewed
 
 ## What I learned
 
